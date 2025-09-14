@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161326687265",
+    "project_id": "audio-video-social-app",
+    "storage_bucket": "audio-video-social-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161326687265:android:54fd9d5d0f8da04ff3ef60",
+        "android_client_info": {
+          "package_name": "com.example.whatsapp_clone_responsive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG3Cgyy-QXO7saHW6Pi1ztknJVTanof6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
